@@ -1,0 +1,64 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+html,
+body{
+
+    height:100%;
+    width: 100%;
+    overflow-x: hidden;
+    background-color: black;
+}
+#main{
+    height:100%;
+    width:100%;
+    
+}
+#fron{
+    
+    font-size:70px;
+    color:white;
+    font-weight: 700;
+    margin-bottom: 425px;
+}
+#fr{
+font-size:70px;
+    color:white;
+    font-weight: 700;
+    margin-bottom: 425px;
+}
+#middle{
+font-size:70px;
+    color:white;
+    font-weight: 700;
+    margin-bottom: 425px;
+}
+#shoot{
+font-size:70px;
+    color:white;
+    font-weight: 700;
+    margin-bottom: 425px;
+}
+#goal{
+font-size:70px;
+    color:white;
+    font-weight: 700;
+    margin-bottom: 425px;
+}
+#feets{
+font-size:70px;
+    color:white;
+    font-weight: 700;
+    margin-bottom: 425px;
+}
+#space{
+    height:650px;
+}
+#img{
+    height:100%;
+    width:100vw;
+    background-size: cover;
+}
